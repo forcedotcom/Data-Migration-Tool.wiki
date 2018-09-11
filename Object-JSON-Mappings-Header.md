@@ -1,0 +1,1 @@
+This section covers the definition of object mappings in JSON and how one can go about creating different kind of mappings based on different relationships among objects.

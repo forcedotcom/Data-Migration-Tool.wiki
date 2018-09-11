@@ -2,7 +2,7 @@
 
 This tool provides following features:
 
-1. Migrate data between one org to another org or from production org to another org.
+1. Migrate data between one org to another org or from production to another org.
 2. Migrate data for parent-child, hierarchical, lookup relationship objects.
 3. Provides the ability to filter the records
 3. Supports external ids
