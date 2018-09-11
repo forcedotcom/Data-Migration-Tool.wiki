@@ -1,0 +1,1 @@
+This section covers how you can go about migrations.
