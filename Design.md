@@ -13,18 +13,18 @@ MetadataCompareService: Lets you compare the metadata for an object between sour
 
 * ValidatorService: Using this service, once the data has been migrated, you can compare the records in source and target orgs.
 
-![Design](https://github.com/forcedotcom/Data-Migration-Tool/tree/master/images/blob/master/design.jpeg)
+![Design](https://github.com/forcedotcom/Data-Migration-Tool/blob/master/images/design.jpeg)
 
 ### Objects Mapping using JSON:
 Given a list of object names, the tool generates the JSON object relationship mapping. However, you may want to edit the JSON mapping, specially for lookup keys.
 
 Let’s consider the below object relationship between three objects. FulfillmentProvider__c and FulfillmentParameterDefinition__c are parent-child objects, FulfillmentProvider__c has a lookup to CloudServiceProvider object.
 
-![Object Relationships](https://github.com/forcedotcom/Data-Migration-Tool/tree/master/images/blob/master/objects-relationships.png)
+![Object Relationships](https://github.com/forcedotcom/Data-Migration-Tool/blob/master/images/objects-relationships.png)
 
 The JSON object mapping for above related objects will look like this:
 
-![JSON Mapping Mapping](https://github.com/forcedotcom/Data-Migration-Tool/tree/master/images/blob/master/json-mapping.png)
+![JSON Mapping Mapping](https://github.com/forcedotcom/Data-Migration-Tool/blob/master/images/json-mapping.png)
 
 Once you have your JSON mapping ready, you are good to experiment.
 
