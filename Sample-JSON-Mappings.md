@@ -95,7 +95,7 @@ Hierarchical mapping:
 [
   {
     "parent": "Approval_Process__c",
-    "externalIdField": "ExternalId_Key__c",
+    "externalIdField": "ExternalKey__c",
     "refresh": true,
     "lookups": [
       {
@@ -106,9 +106,9 @@ Hierarchical mapping:
           "Entry_Criteria_BoolOper__c",
           "Entry_Criteria_Field__c",
           "Entry_Criteria_Field_Value__c",
-          "ExternalId_Key__c"
+          "ExternalKey__c"
         ],
-        "externalIdField": "ExternalId_Key__c"
+        "externalIdField": "ExternalKey__c"
       },
       {
         "lookupMappedField": "Step_Filter__c",
@@ -118,9 +118,9 @@ Hierarchical mapping:
           "Step_Filter_Comparison_Type__c",
           "Step_Filter_Field__c",
           "Step_Filter_Field_Object__c",
-          "ExternalId_Key__c"
+          "ExternalKey__c"
         ],
-        "externalIdField": "ExternalId_Key__c"
+        "externalIdField": "ExternalKey__c"
       },
       {
         "lookupMappedField": "Step_Group__c",
@@ -130,9 +130,9 @@ Hierarchical mapping:
           "Step_Group_Name__c",
           "Step_Group_Rejection_Action__c",
           "Step_Group_Seq_Number__c",
-          "ExternalId_Key__c"
+          "ExternalKey__c"
         ],
-        "externalIdField": "ExternalId_Key__c"
+        "externalIdField": "ExternalKey__c"
       },
       {
         "lookupMappedField": "Step_Group_Action__c",
@@ -142,9 +142,9 @@ Hierarchical mapping:
           "Step_Group_Action_Field_Name_Source__c",
           "Step_Group_Action_Field_Update_Type__c",
           "Step_Group_Action_Field_Value__c",
-          "ExternalId_Key__c"
+          "ExternalKey__c"
         ],
-        "externalIdField": "ExternalId_Key__c"
+        "externalIdField": "ExternalKey__c"
       },
       {
         "lookupMappedField": "Step__c",
@@ -154,9 +154,9 @@ Hierarchical mapping:
           "Step_Approver_Type__c",
           "Step_Assignee__c",
           "Step_Assignee_Id__c",
-          "ExternalId_Key__c"
+          "ExternalKey__c"
         ],
-        "externalIdField": "ExternalId_Key__c"
+        "externalIdField": "ExternalKey__c"
       },
       {
         "lookupMappedField": "Final_Approval_Action__c",
@@ -166,17 +166,17 @@ Hierarchical mapping:
           "Final_Action_Field_Name_Source__c",
           "Final_Action_Field_Update_Type__c",
           "Final_Action_Field_Value__c",
-          "ExternalId_Key__c"
+          "ExternalKey__c"
         ],
-        "externalIdField": "ExternalId_Key__c"
+        "externalIdField": "ExternalKey__c"
       },
       {
         "lookupMappedField": "Group_Action__c",
         "lookupObject": "Approval_Process__c",
         "keys": [
-          "ExternalId_Key__c"
+          "ExternalKey__c"
         ],
-        "externalIdField": "ExternalId_Key__c"
+        "externalIdField": "ExternalKey__c"
       },
       {
         "lookupMappedField": "Initial_Submission_Action__c",
@@ -186,9 +186,9 @@ Hierarchical mapping:
           "Initial_Submission_Field_Name__c",
           "Initial_Submission_Field_Name_Source__c",
           "Initial_Submission_Field_Value__c",
-          "ExternalId_Key__c"
+          "ExternalKey__c"
         ],
-        "externalIdField": "ExternalId_Key__c"
+        "externalIdField": "ExternalKey__c"
       }
     ]
   }
@@ -216,9 +216,9 @@ Masterdetail Mapping with where clause and unmappedFields:
           {
             "lookupMappedField": "Product2Id",
             "lookupObject": "Product2",
-            "where": "ExternalId_Key__c != null",
+            "where": "ExternalKey__c != null",
             "keys": [
-              "ExternalId_Key__c"
+              "ExternalKey__c"
             ]
           }
         ]
@@ -253,8 +253,8 @@ Account mapping with Opportunities and Assets:
 [
   {
     "parent": "Account",
-    "externalIdField": "ExternalId_Key__c",
-    "where": " ExternalId_Key__c != null",
+    "externalIdField": "ExternalKey__c",
+    "where": " ExternalKey__c != null",
     "refresh": true,
     "unmappedFields": [
       "PhotoUrl",
@@ -266,8 +266,8 @@ Account mapping with Opportunities and Assets:
       {
         "parentMappedField": "AccountId",
         "childObject": "Opportunity",
-        "externalIdField": "ExternalId_Key__c",
-        "where": " ExternalId_Key__c != null",
+        "externalIdField": "ExternalKey__c",
+        "where": " ExternalKey__c != null",
         "unmappedFields": [
           "IsClosed",
           "IsWon",
@@ -284,8 +284,8 @@ Account mapping with Opportunities and Assets:
       {
         "parentMappedField": "AccountId",
         "childObject": "Asset",
-        "externalIdField": "ExternalId_Key__c",
-        "where": " ExternalId_Key__c != null",
+        "externalIdField": "ExternalKey__c",
+        "where": " ExternalKey__c != null",
         "sequence": 2
       }
     ],
@@ -293,10 +293,10 @@ Account mapping with Opportunities and Assets:
       {
         "lookupMappedField": "ParentId",
         "lookupObject": "Account",
-        "where": " ExternalId_Key__c != null",
+        "where": " ExternalKey__c != null",
         "keys": [
           "Name",
-          "ExternalId_Key__c"
+          "ExternalKey__c"
         ]
       }
     ]
