@@ -159,8 +159,8 @@ Here's how JSON object mapping will look like for Accounts/Opportunities/Assets:
 [
   {
     "parent": "Account",
-    "externalIdField": "ExternalId_Key__c",
-    "where": " ExternalId_Key__c != null",
+    "externalIdField": "ExternalKey__c",
+    "where": " ExternalKey__c != null",
     "refresh": true,
     "unmappedFields": [
       "PhotoUrl",
@@ -172,8 +172,8 @@ Here's how JSON object mapping will look like for Accounts/Opportunities/Assets:
       {
         "parentMappedField": "AccountId",
         "childObject": "Opportunity",
-        "externalIdField": "ExternalId_Key__c",
-        "where": " ExternalId_Key__c != null",
+        "externalIdField": "ExternalKey__c",
+        "where": " ExternalKey__c != null",
         "unmappedFields": [
           "IsClosed",
           "IsWon",
@@ -190,8 +190,8 @@ Here's how JSON object mapping will look like for Accounts/Opportunities/Assets:
       {
         "parentMappedField": "AccountId",
         "childObject": "Asset",
-        "externalIdField": "ExternalId_Key__c",
-        "where": " ExternalId_Key__c != null",
+        "externalIdField": "ExternalKey__c",
+        "where": " ExternalKey__c != null",
         "sequence": 2
       }
     ],
@@ -199,8 +199,8 @@ Here's how JSON object mapping will look like for Accounts/Opportunities/Assets:
       {
         "lookupMappedField": "ParentId",
         "lookupObject": "Account",
-        "where": " ExternalId_Key__c != null",
-        "keys": ["Name","ExternalId_Key__c"]
+        "where": " ExternalKey__c != null",
+        "keys": ["Name","ExternalKey__c"]
       }
     ]
   }
