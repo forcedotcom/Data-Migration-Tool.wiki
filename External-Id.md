@@ -14,14 +14,14 @@ Note the externalIdField and refresh attributes in JSON. Set externalIdField to 
 [
   {
     "parent": "Approval_Process__c",
-    "externalIdField": "ExternalId_Key__c",
+    "externalIdField": "ExternalKey__c",
     "refresh": true,
     "lookups": [
       {
         "lookupMappedField": "Entry_Criteria__c",
         "lookupObject": "Approval_Process__c",
         "keys": [
-          "ExternalId_Key__c"
+          "ExternalKey__c"
         ]
       }
     ]
