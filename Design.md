@@ -24,7 +24,7 @@ Let’s consider the below object relationship between three objects. Fulfillmen
 
 The JSON object mapping for above related objects will look like this:
 
-![JSON Mapping Mapping](https://github.com/forcedotcom/Data-Migration-Tool/blob/master/images/json-mapping.png)
+![JSON Mapping Mapping](https://gist.github.com/anoop-76/85c38db8da4bf0c2778811b3ce3226e2)
 
 Once you have your JSON mapping ready, you are good to experiment.
 
