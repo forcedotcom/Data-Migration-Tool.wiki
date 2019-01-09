@@ -24,19 +24,6 @@ Let’s consider the below object relationship between three objects. Fulfillmen
 
 The JSON object mapping for above related objects will look like this:
 
-![JSON Mapping Mapping](https://gist.github.com/anoop-76/85c38db8da4bf0c2778811b3ce3226e2)
+![JSON Mapping Mapping](https://github.com/forcedotcom/Data-Migration-Tool/blob/master/images/json-mapping.png)
 
 Once you have your JSON mapping ready, you are good to experiment.
-
-[Simple JSON Mapping](#Simple-JSON-Mapping)
-
-[Lookup JSON Mapping](#Lookup-JSON-Mapping)
-
-[Masterdetail JSON Mapping](#Masterdetail-JSON-Mapping)
-
-[Hierarchical JSON Mapping](#Hierarchical-JSON-Mapping)
-
-[Migrate Multiple Objects](#Migrate-Multiple-Objects)
-
-[Delete data from Target Org](#Delete-From-Target-Org)
-
