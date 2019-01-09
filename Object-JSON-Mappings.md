@@ -51,7 +51,7 @@ Lets say, you want to migrate Approval_Process__c and its child Approval_Step__c
 <pre>
 {
     "parent": "Approval_Process__c",
-    "childs": [
+    "children": [
       {
         "parentMappedField": "Approval_Process__c",
         "childObject": "Approval_Step__c",
@@ -70,7 +70,7 @@ In this example, Pricebook2 is parent object, and PricebookEntry is child object
     "parent": "Pricebook2",
     "where": " IsStandard = false ",
     "unmappedFields": ["IsStandard"],
-    "childs": [
+    "children": [
       {
         "parentMappedField": "Pricebook2Id",
         "childObject": "PricebookEntry",
@@ -106,12 +106,12 @@ Here's how JSON object mapping will look like:
   {
     "parent": "Approval_Process__c",
     "unmappedFields": [],
-    "childs": [
+    "children": [
       {
         "parentMappedField": "Approval_Process__c",
         "childObject": "Approval_Step__c",
         "sequence": 1,
-        "childs": [
+        "children": [
           {
             "parentMappedField": "Approval_Step__c",
             "childObject": "Approval_Term_Condition__c",
@@ -168,7 +168,7 @@ Here's how JSON object mapping will look like for Accounts/Opportunities/Assets:
       "IsCustomerPortal",
       "IsPersonAccount"
     ],
-    "childs": [
+    "children": [
       {
         "parentMappedField": "AccountId",
         "childObject": "Opportunity",
