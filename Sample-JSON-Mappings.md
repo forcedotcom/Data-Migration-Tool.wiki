@@ -38,12 +38,12 @@ Masterdetail mapping:
   {
     "parent": "Approval_Process__c",
     "unmappedFields": [],
-    "childs": [
+    "children": [
       {
         "parentMappedField": "Approval_Process__c",
         "childObject": "Approval_Step__c",
         "sequence": 1,
-        "childs": [
+        "children": [
           {
             "parentMappedField": "Approval_Step__c",
             "childObject": "Approval_Term_Condition__c",
@@ -205,7 +205,7 @@ Masterdetail Mapping with where clause and unmappedFields:
     "parent": "Pricebook2",
     "where": " IsStandard = false ",
     "unmappedFields": ["IsStandard"],
-    "childs": [
+    "children": [
       {
         "parentMappedField": "Pricebook2Id",
         "childObject": "PricebookEntry",
@@ -262,7 +262,7 @@ Account mapping with Opportunities and Assets:
       "IsCustomerPortal",
       "IsPersonAccount"
     ],
-    "childs": [
+    "children": [
       {
         "parentMappedField": "AccountId",
         "childObject": "Opportunity",
